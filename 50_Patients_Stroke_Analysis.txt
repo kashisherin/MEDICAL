@@ -1,0 +1,15 @@
+﻿================================================================
+             50-PATIENT STROKE ANALYSIS REPORT
+             Generated: 2025-12-19 22:35:25
+             Total Patients: 50
+             Patients with Stroke Events: 0
+================================================================
+✅ NORMAL READING:
+  Patient: PATIENT_050
+  Time: 
+  Glucose: 136 mg/dL (Normal range)
+  Lactate: 1.98596155996712 mmol/L (Normal range)
+  Tissue O2: 37 mmHg (Normal perfusion)
+  L/O Ratio: 0.05 (<0.1 = Normal)
+  Status: No Stroke Detected
+

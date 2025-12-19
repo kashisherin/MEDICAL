@@ -1,0 +1,28 @@
+﻿BEETLE-NET STROKE DATASET ANALYSIS REPORT
+==========================================
+Analysis Date: 2025-12-19 22:26:46
+Dataset: 50_Patients_Stroke_Data.csv
+Records Analyzed: 1200
+
+SUMMARY STATISTICS:
+• Total Records: 1200
+• Stroke Events: 9 (0.75%)
+• Normal Readings: 1191 (99.25%)
+
+BIOMARKER AVERAGES: • Glucose: 125.2 mg/dL • Lactate: 1.3 mmol/L • Tissue O2: 39.1 mmHg
+
+STROKE EVENT ANALYSIS:
+• Total stroke events: 9 • Patients affected: 9 • Average readings per stroke patient: 1
+
+KEY FINDINGS:
+1. Stroke events show elevated glucose (>180 mg/dL) and lactate (>2.2 mmol/L)
+2. Lactate/Oxygen ratio is a key indicator for ischemia detection
+3. Multiple biomarkers provide comprehensive stroke risk assessment
+
+RECOMMENDATIONS FOR BEETLE-NET SYSTEM:
+1. Set L/O Ratio threshold at 0.1 for critical ischemia alert
+2. Monitor glucose spikes >200 mg/dL as early warning
+3. Combine with neurological symptoms (FAST) for confirmation
+4. Adjust sensitivity for patients with TBI history
+
+ANALYSIS COMPLETE
